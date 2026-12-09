@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GateEval — trace-driven release gates for tool-using AI agents.">
+  <title>GateEval / Agent evaluation workspace</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23172220'/%3E%3Cpath d='M19 44V20h26v24M32 20v24' fill='none' stroke='%239de6b8' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-icon">G</span> GateEval<span class="version">/ 01</span></a>
+    <div class="workspace"><span class="workspace-icon">R</span><div>Returns agent<small>Evaluation workspace</small></div><span class="live-dot"></span></div>
+    <p class="nav-label">WORKSPACE</p>
+    <nav aria-label="Main navigation">
+      <button class="nav-item active" data-page="overview"><span>◫</span> Overview</button>
+      <button class="nav-item" data-page="runs"><span>↗</span> Experiment runs <i id="run-count">0</i></button>
+      <button class="nav-item" data-page="compare"><span>⇄</span> Compare agents</button>
+      <button class="nav-item" data-page="dataset"><span>▦</span> Test dataset <i>24</i></button>
+      <button class="nav-item" data-page="methods"><span>≡</span> Evaluation guide</button>
+    </nav>
+    <div class="sidebar-note"><span class="note-icon">⌘</span><strong>Evidence before release.</strong><p>Follow the trace. Find the failure. Ship with a clear gate.</p></div>
+    <div class="sidebar-footer"><span class="live-dot"></span> Local environment<span>v0.2.0</span></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar"><div><span class="muted">Workspace</span><span class="slash">/</span> Returns agent <span class="environment">SANDBOX</span></div><span class="topbar-right">Fixed snapshot <b>09 DEC 2026</b></span></header>
+    <main id="main">
+      <div class="page-heading"><div><p class="eyebrow">AGENT QUALITY / RELEASE READINESS</p><h1 id="page-title">Evaluation overview<span>.</span></h1><p id="page-subtitle">A clear view of what your agent does, and whether it should ship.</p></div><button id="demo-button" class="primary"><span>▷</span> Run demo suite</button></div>
+      <div id="notification" role="status" hidden></div>
+      <div id="content"><div class="empty">Loading your evaluation workspace…</div></div>
+      <footer class="main-footer"><span><b>GATEEVAL</b> / Trace-driven agent evaluation</span><span>Simulated returns · No payment provider connected</span></footer>
+    </main>
+  </div>
+  <div id="drawer-backdrop" class="backdrop" hidden></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden></aside>
+</body>
+</html>
