@@ -1,0 +1,8 @@
+include uv.lock
+include .python-version
+include .env.example
+include docs/ARCHITECTURE.md
+include docs/VALIDATION.md
+include scripts/smoke_ui.py
+recursive-include gateeval/web *.html *.css *.js
+recursive-include gateeval/data *.json
