@@ -2,7 +2,7 @@
 
 A refund-support assistant built with **Python 3.12+, LangChain, LangGraph memory, OpenAI, DeepEval, Pydantic, python-dotenv and uv**.
 
-Inspired by [Mohamad Hachem's LangChain Agent Evaluation System](https://github.com/Mohamad-Hachem/LangChain_Agent_Evaluation_System). GateEval implements the refund-assistant evaluation workflow with its own fixtures, tool implementations and evidence exports.
+ GateEval implements the refund-assistant evaluation workflow with its own fixtures, tool implementations and evidence exports.
 
 ## Install
 
