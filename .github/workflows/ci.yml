@@ -1,0 +1,20 @@
+name: GateEval checks
+on: [push, pull_request]
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: uv sync --locked --python ${{ matrix.python-version }}
+      - run: uv run --no-sync python -m unittest discover -v
+      - run: uv run --no-sync gateeval run --agent policy --fail-on-gate --output artifacts/ci-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-${{ matrix.python-version }}
+          path: artifacts/ci-report.json
